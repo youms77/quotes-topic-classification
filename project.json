@@ -6,34 +6,23 @@
     "en": "Classifying quotes by topic"
   },
   "summary": {
-    "fr": "Collecte de citations avec Selenium et classification par thème avec TF-IDF.",
+    "fr": "Collecte automatisée de 100 citations et prédiction de leur thème à partir du texte.",
     "en": "Quotes collected with Selenium and classified by topic with TF-IDF."
   },
   "description": {
     "fr": [
-      "Peut-on retrouver le thème d'une citation à partir de son texte ? Les citations sont collectées avec Selenium sur un site d'entraînement, puis représentées par TF-IDF et classées avec le Bayes naïf et la régression logistique.",
-      "Le corpus compte 100 citations et la régression logistique est le modèle retenu. L'échantillon est petit : les performances sont à lire avec prudence."
+      "Ce projet couvre une chaîne complète de fouille de textes : collecte de citations avec Selenium sur un site d'entraînement, représentation des textes par TF-IDF, puis classification par thème avec le classifieur bayésien naïf et la régression logistique.",
+      "La régression logistique est le modèle retenu. Avec 100 citations, l'échantillon est trop petit pour établir une différence nette entre les deux modèles."
     ],
     "en": [
       "Can the topic of a quote be recovered from its text? Quotes are collected with Selenium from a practice website, represented with TF-IDF and classified with naive Bayes and logistic regression.",
       "The corpus holds 100 quotes and logistic regression is the selected model. The sample is small, so performance figures should be read with caution."
     ]
   },
-  "methods": [
-    "Web scraping",
-    "TF-IDF",
-    "Naive Bayes",
-    "Logistic regression"
-  ],
-  "tools": [
-    "Python",
-    "Selenium",
-    "Streamlit"
-  ],
+  "methods": ["Web scraping", "TF-IDF", "Naive Bayes", "Logistic regression"],
+  "tools": ["Python", "Selenium", "Streamlit"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Auteur unique.",
     "en": "Sole author."

@@ -2,10 +2,16 @@
 
 # Classification de citations par thème
 
-Peut-on retrouver le thème d'une citation à partir de son texte ? Les citations sont collectées avec Selenium sur un site d'entraînement, puis représentées par TF-IDF et classées avec le Bayes naïf et la régression logistique.
+## Présentation
 
-Le corpus compte 100 citations et la régression logistique est le modèle retenu. L'échantillon est petit : les performances sont à lire avec prudence.
+Ce projet couvre une chaîne complète de fouille de textes : collecte de citations avec Selenium sur un site d'entraînement, représentation des textes par TF-IDF, puis classification par thème avec le classifieur bayésien naïf et la régression logistique.
+
+La régression logistique est le modèle retenu. Avec 100 citations, l'échantillon est trop petit pour établir une différence nette entre les deux modèles.
+
+## Support
 
 - [Présentation (PowerPoint)](presentation_citations.pptx)
 
-Auteur : YOUMBI BILLONG Joël, Club DataTech, ISSEA (Yaoundé).
+## Auteur
+
+YOUMBI BILLONG Joël, Club DataTech, ISSEA (Yaoundé).
